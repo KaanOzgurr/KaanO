@@ -6,7 +6,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 3rd year **Information Systems & Technologies** student
+- 🎓 4th year **Information Systems & Technologies** student
 - 🤖 Passionate about **AI, Machine Learning & NLP**
 - 🔭 Currently building AI-powered desktop applications with **Java & HuggingFace**
 - 🌱 Always learning new technologies and exploring datasets
