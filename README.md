@@ -30,7 +30,7 @@ Desktop NLP application integrating Facebook's `bart-large-cnn` model via Huggin
 
 ## 📫 Connect
 
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com) *(kendi profil linkini yapıştır)*
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com) 
 - **GitHub:** [https://github.com](https://github.com)
 - **Kaggle:** [https://kaggle.com](https://kaggle.com)
 - **HuggingFace:** [huggingface.co/Kaan28](https://huggingface.co)
